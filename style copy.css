@@ -393,3 +393,227 @@ body{
     .hci-doc-links { display: block; }
     .hci-doc-links .btn { display: block; margin: 10px 0; }
 }
+
+/* ---------- A.C.T. BISON VISUAL REFINEMENTS ---------- */
+
+/* Consistent typography throughout the portfolio.
+   Font Awesome retains its own icon font. */
+body,
+body * {
+    font-family: inherit;
+}
+
+/* Center the HCI university/course label. */
+.hci-eyebrow {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* More consistent spacing throughout the UX case study. */
+.hci-case-study {
+    padding-top: 65px;
+    padding-bottom: 75px;
+}
+
+.hci-summary {
+    margin-top: 28px;
+    margin-bottom: 24px;
+}
+
+.hci-case-study h2 {
+    margin: 28px 0 10px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.hci-case-study p,
+.hci-case-study li {
+    line-height: 1.75;
+}
+
+.hci-case-study p {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+/* Keep the research callout close to its related content. */
+.hci-callout {
+    margin: 18px 0;
+}
+
+/* Match DesignHive's card animation. */
+.hci-card {
+    background: #f9f9f9;
+    padding: 20px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    border-top-left-radius: 0;
+    border-bottom-right-radius: 0;
+    transition: 1s;
+}
+
+.hci-card:hover {
+    background: #000;
+    color: #fff;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+.hci-card:hover p {
+    color: #fff;
+}
+
+.hci-card:hover .fa {
+    color: #bf5ea4;
+}
+
+/* Add separation between the About photo and heading. */
+.about .col-md-6:nth-child(2) {
+    padding-top: 20px;
+}
+
+/* Mobile refinements. */
+@media (max-width: 767px) {
+    .hci-case-study {
+        padding-top: 50px;
+        padding-bottom: 55px;
+    }
+
+    .hci-case-study h2 {
+        margin-top: 24px;
+        margin-bottom: 10px;
+        font-size: 22px;
+    }
+
+    .about .col-md-6:nth-child(2) {
+        padding-top: 25px;
+    }
+}
+
+/* ---------- FINAL PORTFOLIO REFINEMENTS ---------- */
+
+/* A.C.T. BISON: consistent black-and-white palette */
+.hci-case-study {
+    color: #222;
+    background: #fff;
+}
+
+.hci-eyebrow,
+.hci-subtitle {
+    color: #000;
+}
+
+.hci-summary div,
+.hci-card {
+    background: #f9f9f9;
+    border-left: 3px solid #000;
+}
+
+/* Match the size, padding, and corner shapes of DesignHive cards. */
+.hci-card {
+    padding: 10px;
+    margin: 20px 0 0;
+    height: calc(100% - 20px);
+    min-height: 190px;
+    box-sizing: border-box;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    border-top-left-radius: 0;
+    border-bottom-right-radius: 0;
+    display: flex;
+    flex-direction: column;
+    transition: 1s;
+}
+
+.hci-card .fa {
+    color: #000;
+    font-size: 20px;
+    margin: 0 10px 12px;
+}
+
+.hci-card h4 {
+    color: #000;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 3px;
+}
+
+.hci-card p {
+    color: #777;
+    font-size: 15px;
+    margin: 20px 3px 3px;
+}
+
+.hci-card:hover {
+    background: #000;
+    color: #fff;
+    border-left-color: #000;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+.hci-card:hover .fa,
+.hci-card:hover h4,
+.hci-card:hover p {
+    color: #fff;
+}
+
+/* Keep supporting-document buttons monochromatic. */
+.hci-doc-links .btn {
+    background: #000;
+    border-color: #000;
+}
+
+.hci-doc-links .btn:hover {
+    background: #333;
+    border-color: #333;
+}
+
+/* DESIGNHIVE: reduce excessive heading-to-text spacing.
+   Scoped to the DesignHive case study only. */
+.resume .col-md-12 > h3 {
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
+.resume .col-md-12 > p {
+    margin-top: 0;
+    margin-bottom: 16px;
+    line-height: 1.75;
+}
+
+/* Keep card spacing consistent with the tighter section rhythm. */
+.resume .services-box {
+    margin-top: 20px;
+}
+
+@media (max-width: 767px) {
+    .hci-card {
+        min-height: 0;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .resume .col-md-12 > h3 {
+        margin-top: 22px;
+        margin-bottom: 8px;
+    }
+}
+
+/* Remove purple styling from the Research Themes callout */
+.hci-callout {
+    background: #f8f8f8;
+    border-left: 4px solid #000;
+    color: #222;
+}
+
+.hci-callout small {
+    color: #666;
+}
